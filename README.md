@@ -7,7 +7,7 @@ appears on your GitHub profile.
 
 - ### [Book Scraper](https://github.com/SShSoftwareEngineer/Book-Scraper.git)  
   Distributed web scraping system (Playwrite) with async processing and task queues.  
-  Multi-stage pipeline: async scrapers collect HTML → task queue (queue.Queue or Celery) distributes to worker threads → parsers extract structured data → separate writer thread stores to PostgreSQL. Implements producer-consumer pattern, error handling, retry logic.   
+  Multi-stage pipeline: async scrapers collect HTML → task queue (queue.Queue or Celery + Redis) distributes to worker threads → parsers extract structured data → separate writer thread stores to PostgreSQL. Implements producer-consumer pattern, error handling, retry logic.   
   Key achievements:
   - Built distributed processing architecture with task queues
   - Implemented async scraping with rate limiting
@@ -60,14 +60,25 @@ appears on your GitHub profile.
 
 ## Certificates
 
+- [Google AI Professional Certification](https://www.coursera.org/account/accomplishments/specialization/09I8Z7VLTTOC)  
+
+
 - [Python Developer Diploma](https://testprovider.com/ru/search-certificate/TP75891538D)
     - [Python Advanced](https://testprovider.com/ru/search-certificate/TP22720228)
     - [Databases. PostgreSQL](https://testprovider.com/ru/search-certificate/TP96877762)
     - [Git](https://testprovider.com/ru/search-certificate/TP29442845)
     - [Django Starter](https://testprovider.com/ru/search-certificate/TP42857906)
+
+
 - [Docker](https://testprovider.com/ru/search-certificate/TP91237119)
+
+
 - [HTML5&CSS3 Starter](https://testprovider.com/ru/search-certificate/TP24404857)
+
+
 - [JavaScript Starter](https://testprovider.com/ru/search-certificate/TP13025243)
+
+
 - [C++ Starter](https://testprovider.com/ru/search-certificate/TP07430920)
 
 ## Courses
