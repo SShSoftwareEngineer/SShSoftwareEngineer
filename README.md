@@ -3,16 +3,24 @@
 appears on your GitHub profile.
 -->
 
+# Python Backend Developer & Data Engineer
+
+I build data pipelines and backend services in Python: web scraping and ETL, task queues, databases, Docker and CI/CD.
+My projects and certificates are below.
+
+**Tech:** Python, asyncio, Celery, Redis, PostgreSQL, SQLAlchemy, Django, Flask, Playwright, Pandas, Docker, GitHub Actions, pytest
+
 ## Projects
 
-- ### [Book Scraper](https://github.com/SShSoftwareEngineer/Book-Scraper.git)  
-  Distributed web scraping system (Playwrite) with async processing and task queues.  
-  Multi-stage pipeline: async scrapers collect HTML → task queue (queue.Queue or Celery + Redis) distributes to worker threads → parsers extract structured data → separate writer thread stores to PostgreSQL. Implements producer-consumer pattern, error handling, retry logic.   
-  Key achievements:
-  - Built distributed processing architecture with task queues
-  - Implemented async scraping with rate limiting
-  - Designed fault-tolerant pipeline with retry mechanisms
-  - Optimized performance with multi-threading/multiprocessing
+- ### [Book Scraper](https://github.com/SShSoftwareEngineer/Book-Scraper)  
+  Distributed scraper for books.toscrape.com: Playwright, Celery (threads pool), Redis and PostgreSQL. Runs locally, in Docker Compose or in GitHub Actions.  
+  Key features:
+  - Retries only for temporary errors, browser recovery, idempotent batch upserts (the newest scrape wins), a run summary with exit codes 0 / 1 / 2
+  - Typed PostgreSQL schema with CHECK rules, migrations under Alembic
+  - Hardened Docker images (non-root, read-only filesystem, healthchecks), published to GHCR by CI
+  - 322 unit tests plus integration tests on real Chromium, Redis and PostgreSQL (testcontainers), about 95% coverage, pylint and mypy in CI  
+
+  Stack: Python 3.14, Playwright, Celery, Redis, PostgreSQL, Alembic, pydantic, Docker, Poetry, pytest, GitHub Actions
 ####
 - ### [Telegram Saver](https://github.com/SShSoftwareEngineer/Telegram_Saver.git)  
   Data extraction and storage system for Telegram content with flexible retrieval options.  
