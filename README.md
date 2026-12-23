@@ -8,7 +8,7 @@ appears on your GitHub profile.
 I build data pipelines and backend services in Python: web scraping and ETL, task queues, databases, Docker and CI/CD.
 My projects and certificates are below.
 
-**Tech:** Python, asyncio, Celery, Redis, PostgreSQL, SQLAlchemy, Django, Flask, Playwright, Pandas, Docker, GitHub Actions, pytest
+**Tech:** Python, asyncio, Celery, Redis, PostgreSQL, SQLAlchemy, FastAPI, Django, Flask, Playwright, Telethon, Pandas, Docker, GitHub Actions, pytest
 
 ## Projects
 
@@ -22,19 +22,16 @@ My projects and certificates are below.
 
   Stack: Python 3.14, Playwright, Celery, Redis, PostgreSQL, Alembic, pydantic, Docker, Poetry, pytest, GitHub Actions
 ####
-- ### [Telegram Saver](https://github.com/SShSoftwareEngineer/Telegram_Saver.git)  
-  Data extraction and storage system for Telegram content with flexible retrieval options.  
+- ### [Telegram Saver](https://github.com/SShSoftwareEngineer/Telegram_Saver)  
+  Personal archive of Telegram messages and media with a local web interface: pick what to keep, search and tag it, export it.  
   Key features:
-  - Manual and automated data extraction from Telegram channels using Telethon API
-  - SQLAlchemy ORM for database-agnostic storage (SQLite/PostgreSQL ready)
-  - Processing of multiple content types: messages, media files, documents, user info, etc.
-  - Web-based interface for saved content exploration (Flask + JavaScript)
-  - Asynchronous operations with AsyncIO for efficient data handling
-  Use case: Personal archive and data analysis tool for selective content preservation  
-  Impact: 
-  - Archived 2,000+ messages from monitored channels
-  - Organized 500+ media files with metadata
-  - Database design supports easy migration to PostgreSQL for scaling
+  - Telethon client with its asyncio loop in a background thread, FastAPI routes and vanilla JavaScript
+  - SQLAlchemy 2 over SQLite, schema versioned with Alembic (applied at the start, with a backup first)
+  - Search by chat, date, text and tags; saved and exported messages are readable as HTML pages without the application
+  - Safety: local address only, cross-site requests rejected, deletion only in "Saved Messages" after a confirmation
+  - 650+ tests with Telegram mocked, mypy and pylint in CI on Ubuntu and Windows  
+
+  Stack: Python 3.14, Telethon, FastAPI, SQLAlchemy, Alembic, SQLite, Jinja2, JavaScript, Poetry, pytest, GitHub Actions
 ####
 - ### [Job Posting Parser](https://github.com/SShSoftwareEngineer/Job_Posting_Parser)  
   Multi-source job market intelligence system for automated vacancy data collection and analysis.  
